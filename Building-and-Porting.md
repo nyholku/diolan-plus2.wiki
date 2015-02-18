@@ -37,7 +37,7 @@ PROCESSOR	= 18f4550
 
 You will need to change the CONFIG definitions in the bootloader because the bootloader and your application code (need to) share the same CONFIG settings and what ever CONFIG setting you have in your application code needs to be moved to the bootloader code and the bootloader compiled with those settings.
 
-Obviously the most important settings are those related to the USB engine in the chip. Those need be set to be to generate the internal 48 MHz USB clock with the crystal you are using.
+Obviously the most important settings are those related to the USB engine in the chip. Those need to be set to  generate the internal 48 MHz USB clock with the crystal you are using.
 
 Also pay attention to the the 'code protection' settings in the CONFIG registers if you copy your settings from the application project to the bootloader, they need to be turned ON if you want to prevent anyone from reading back your application code from the device.
 
